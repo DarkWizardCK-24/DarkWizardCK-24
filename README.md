@@ -66,7 +66,7 @@
 
 | Company | Role | Period | What I worked on |
 | :-- | :-- | :-- | :-- |
-| **Aainova** | Software Developer | Jan 2026 to present | Flutter apps on Google Play and the App Store, Next.js web apps, FastAPI services and admin panels |
+| **Aainova (AAIBUZZ)** | Software Developer | Jan 2026 to present | Flutter apps on Google Play and the App Store, Next.js web apps, FastAPI services and admin panels |
 | **Prosoft Informatics** | Flutter Developer | May to Sep 2025 | Medical-services app for Android and iOS with Google Maps, Azure Translator and OCR |
 | **LawCrust Global Consultancy** | Web & Flutter Developer Intern | Jan to May 2025 | Razorpay payments, WordPress API and Twilio booking confirmations |
 | **Jio Platforms** | Frontend Developer Intern | Jan to May 2024 | RPOS front-end screens in React.js with REST APIs tested in Postman |
